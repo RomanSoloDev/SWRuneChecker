@@ -1,0 +1,8 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# User files
+user/
+
+# Ignore output
+output.txt
